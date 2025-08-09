@@ -1,0 +1,13 @@
+here
+tidyverse
+stringr
+ggplot2
+tidybayes
+posterior
+bayesplot
+patchwork
+forcats
+knitr
+kableExtra
+scales
+
