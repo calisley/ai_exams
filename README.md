@@ -22,24 +22,9 @@ To reproduce the analyses:
    make
    ```
    This will:
-   - Delete all processed output files and models
    - Reprocess the raw data
    - Fit the Bayesian 2PL IRT model
    - Regenerate all plots in the `plots/` directory
-
-## File Overview
-
-- `Makefile` — Automates all steps: data processing, model fitting, and plotting.
-- `requirements_r.txt` — List of required R packages.
-- `IRT/data.R` — Cleans and prepares the data for modeling.
-- `IRT/fit_2PL.R` — Fits the Bayesian 2PL IRT model.
-- `IRT/plots.R` — Generates all figures and tables.
-- `data/raw/` — Contains the raw data files for replication.
-- `plots/` — Output directory for generated plots.
-
-## Notes
-
-- If you encounter issues with CmdStanR or package installation, see the comments in the `Makefile` for troubleshooting tips.
 
 ---
 
